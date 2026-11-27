@@ -20,6 +20,6 @@ xd
 no funciona aaaa
 chale
 
-
+![Gráfica de contribuciones](Captura.PNG)
 
 
